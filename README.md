@@ -1,21 +1,68 @@
 # Boes Architecten
 
-Architectuurportfolio met een beveiligde beheeromgeving op `/beheer`.
+Website van [Boes Architecten](https://www.boesarchitecten.nl): een architectuurportfolio met een meubelpagina, een contactformulier en een eigen beheeromgeving op `/beheer`.
+
+De site is gebouwd met ChatGPT Sites en draait op Cloudflare Workers (React/Vinext, D1-database, R2-opslag).
+
+## Projectstructuur
+
+| Map / bestand | Inhoud |
+| --- | --- |
+| `app/` | Routes: publieke site (`route.ts`), meubels, voorbeeldweergave, beheer, API, media, sitemap en robots.txt |
+| `lib/` | CMS-logica, rendering van de site (`site-template.html`, `render.ts`), SEO, mail/SMTP en de startinhoud |
+| `components/ui/` | De UI-componenten die de beheeromgeving gebruikt (shadcn/ui) |
+| `public/` | Stylesheet, browserscripts, favicon en de vaste afbeeldingen in `assets/` |
+| `db/`, `drizzle/` | Databaseschema en migraties (Drizzle ORM, Cloudflare D1) |
+| `tests/` | Tests voor CMS, mail, SEO en leesbare HTML |
+| `build/`, `scripts/`, `.openai/` | Build- en hostingconfiguratie van ChatGPT Sites |
+| `vendor/` | Meegeleverde shadcn-Tailwind-stijlen |
+
+## Ontwikkelen
+
+Vereist Node.js 22.13 of nieuwer en pnpm 11.25.0 (bijvoorbeeld via `corepack`).
+
+```bash
+pnpm install --frozen-lockfile
+pnpm dev          # ontwikkelserver op http://localhost:5173
+pnpm build        # productiebuild
+pnpm typecheck    # TypeScript-controle
+pnpm lint         # ESLint
+pnpm test         # CMS-, mail- en SEO-tests (SQLite-testdatabase, geen productiedata)
+```
+
+Voor een volledig werkende lokale site moeten ook de lokale D1-database (migraties uit `drizzle/`) en de opslagbindings zijn ingericht. Migraties zijn na publicatie onveranderlijk: maak voor schemawijzigingen een nieuwe migratie met `pnpm db:generate`.
 
 ## Inhoud beheren
 
-Log in met het ChatGPT-account van de eigenaar. Projecten, tekstvelden, startfoto’s en het portret zijn aanpasbaar. Concept opslaan bewaart wijzigingen in D1. Voorbeeld toont uitsluitend het opgeslagen concept aan de eigenaar. Publiceren vervangt de gepubliceerde inhoud atomair. Foto’s staan in R2; ongepubliceerde foto’s vereisen eigenaarsauthenticatie.
+Log op `/beheer` in met het ChatGPT-account van de eigenaar. Projecten, teksten, startfoto's, het portret en het favicon zijn daar aanpasbaar.
 
-## Beveiliging
+- **Concept opslaan** bewaart wijzigingen in D1.
+- **Voorbeeld** (`/voorbeeld`) toont het opgeslagen concept, alleen voor de eigenaar.
+- **Publiceren** vervangt de gepubliceerde inhoud in één keer.
+- Gelijktijdige bewerkingen worden met een revisiecontrole tegen overschrijven beschermd.
+- **Website zichtbaar voor klanten** schakelt direct een onderhoudspagina (HTTP 503) in of uit; beheer en voorbeeld blijven bereikbaar.
+- Het contactformulier verstuurt via `/api/contact`; de SMTP-instellingen staan onder `/beheer/mail`.
 
-De Sites-dispatcher levert de vertrouwde identiteitsheaders. De eerste aanmelding mag alleen van het geverifieerde eigenaarsaccount komen; vervolgens autoriseert het beheer op de vaste gebruikers-ID van deze Site. De bootstrap-allowlist staat alleen in servercode. Iedere beheeraanvraag controleert autorisatie. Schrijfaanvragen controleren ook Origin. Gelijktijdige edits gebruiken een revisiecontrole om overschrijven te voorkomen.
+## Wat niet in deze repository staat
 
-## Ontwikkeling
+De actuele inhoud en geheimen staan in de hostingomgeving, niet in Git:
 
-Volg de Sites build- en publicatieworkflow. `node scripts/test-cms.mjs` controleert de echte routehandlers met een SQLite-testdatabase en nagebootste dispatcherheaders/opslag. `node node_modules/typescript/bin/tsc --noEmit` controleert types. Deze tests maken geen productiegegevens aan. Migraties staan in `drizzle/` en zijn na publicatie onveranderlijk.
+- **Cloudflare D1** (`DB`): gepubliceerde teksten, projecten, concepten, revisies en instellingen.
+- **Cloudflare R2** (`BUCKET`): foto's die via het beheer zijn geüpload (opgevraagd via `/media/...`).
+- **Runtime-geheimen**: onder andere `MAIL_ENCRYPTION_KEY` en het SMTP-wachtwoord.
 
-De contactpagina gebruikt een e-maillink. Het contactformulier verstuurt nog geen berichten.
+`lib/initial-content.json` is alleen de oorspronkelijke startinhoud, geen kopie van de live inhoud.
 
-## Tijdelijk sluiten
+## Hosting en verhuizen
 
-De schakelaar Website zichtbaar voor klanten werkt direct en onafhankelijk van conceptpublicatie. Uit toont een onderhoudspagina (HTTP 503) en schermt geüploade foto’s af. Beheer en conceptvoorbeeld blijven beschikbaar voor de eigenaar. De instelling wordt opgeslagen in cms_availability en begint op uit. De platformtoegang moet openbaar blijven om deze schakelaar te kunnen gebruiken.
+De hostingconfiguratie staat in `.openai/hosting.json` en `vite.config.ts`. Dit is een serverapplicatie; GitHub Pages of andere statische hosting volstaat niet.
+
+Bij verhuizing naar andere hosting:
+
+1. Zet de D1-inhoud en de R2-bestanden afzonderlijk over en stel de geheimen opnieuw in.
+2. Sluit de bindings `DB` en `BUCKET` aan op de nieuwe omgeving.
+3. Vervang de aanmelding in `app/chatgpt-auth.ts`: die vertrouwt de identiteitsheaders van de ChatGPT Sites-dispatcher. Accepteer die headers elders **nooit** rechtstreeks, want dan kan iedere bezoeker zich als eigenaar voordoen.
+
+## Herkomst
+
+Geëxporteerd uit ChatGPT Sites op 16 december 2026 (websiteversie 138, bron-commit `4aba5e9`). De eerste commit in deze repository is de ongewijzigde export.

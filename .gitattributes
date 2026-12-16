@@ -1,0 +1,6 @@
+# Bewaar alle tekstbestanden met LF-regeleinden (shellscripts werken niet met CRLF).
+* text=auto eol=lf
+
+*.webp binary
+*.png binary
+*.jpg binary
