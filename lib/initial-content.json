@@ -1,0 +1,158 @@
+{
+  "texts": {
+    "home_title": "DESIGN\nFOR CHANGE",
+    "vision_title": "Design for change.",
+    "vision_kicker": "Ruimte voor verandering",
+    "vision_p0": "Een gebouw voor vandaag.\nMet ruimte voor morgen.",
+    "vision_p1": "De manier waarop we wonen, werken en leven verandert. Architectuur kan daarin meebewegen. Met ruimtes die flexibel zijn, zich laten aanpassen en verschillende functies kunnen krijgen.",
+    "vision_p2": "Dat is het uitgangspunt van Boes Architecten: ontwerpen met oog voor de toekomst.",
+    "value_1_title": "Verandering",
+    "value_1_text": "Ruimte die meebeweegt met nieuwe wensen en gebruik.",
+    "value_2_title": "Toekomstbestendig",
+    "value_2_text": "Keuzes die verder kijken dan de behoeften van vandaag.",
+    "value_3_title": "Regeneratief",
+    "value_3_text": "Ontwerpen vanuit de samenhang tussen gebouw, mens en omgeving.",
+    "projects_title": "Een visie krijgt vorm.",
+    "process_title": "Van eerste idee\ntot oplevering.",
+    "process_intro": "Een ontwerp groeit stap voor stap.\nOntdek de fases van het proces.",
+    "step_1_title": "Visie & concept",
+    "step_1_text": "We brengen wensen, mogelijkheden en de kwaliteiten van de plek samen in een helder vertrekpunt voor het ontwerp.",
+    "step_2_title": "Ontwerp",
+    "step_2_text": "Tijdens de ontwerpfase krijgt het architectonisch ontwerp vorm in gevels, plattegronden, doorsneden en 3D-modellen.",
+    "step_3_title": "Interieur",
+    "step_3_text": "Indeling, materialen en licht verbinden het interieur met de architectuur en het dagelijks gebruik.",
+    "step_4_title": "Uitwerking van het ontwerp",
+    "step_4_text": "Het ontwerp wordt verder uitgewerkt met aandacht voor detaillering, materialen en de uitvoering.",
+    "step_5_title": "Prijsvorming",
+    "step_5_text": "De uitgewerkte plannen vormen de basis voor het in kaart brengen en bespreken van de bouwkosten.",
+    "step_6_title": "Uitvoeringsbegeleiding",
+    "step_6_text": "Tijdens de bouw houden we aandacht voor de vertaling van het ontwerp naar de praktijk.",
+    "step_7_title": "Oplevering",
+    "step_7_text": "Bij de afronding kijken we naar het resultaat en de laatste aandachtspunten voordat het gebouw in gebruik wordt genomen.",
+    "bureau_title": "Boes Architecten.",
+    "bureau_intro": "Elk ontwerp begint\nmet goed kijken.",
+    "bureau_text": "Naar de plek. Naar de mensen die er wonen of werken. En naar de mogelijkheden die een gebouw kan bieden, nu en in de toekomst.",
+    "faq_1_title": "Waarom een architect?",
+    "faq_1_text": "Een architect brengt gebruik, ruimte, licht en materiaal samen in één ontwerp en helpt om wensen te vertalen naar een uitvoerbaar plan.",
+    "faq_2_title": "Waarom Boes Architecten?",
+    "faq_2_text": "Design for change is ons vertrekpunt: architectuur die ruimte biedt aan verandering, met aandacht voor de samenhang tussen gebouw en omgeving.",
+    "contact_title": "Een nieuw idee\nbegint met\neen gesprek.",
+    "contact_intro": "Vertel ons over je plannen.",
+    "footer_text": "Design for change.",
+    "contact_name": "Philip Boes",
+    "contact_street": "De Watergang 31",
+    "contact_city": "7671 SV Vriezenveen",
+    "contact_email": "info@boesarchitecten.nl",
+    "contact_form_note": "Vertel ons over je plannen. Je bericht wordt rechtstreeks naar info@boesarchitecten.nl verstuurd.",
+    "contact_form_name_label": "Naam",
+    "contact_form_email_label": "E-mailadres",
+    "contact_form_message_label": "Waar kunnen we bij helpen?",
+    "contact_form_name_placeholder": "Je naam",
+    "contact_form_email_placeholder": "Je e-mailadres",
+    "contact_form_message_placeholder": "Vertel iets over je project",
+    "contact_form_send": "Versturen",
+    "furniture_label": "BOES ARCHITECTEN",
+    "furniture_title": "Eigen gemaakte\nmeubels.",
+    "furniture_empty": "Binnenkort vind je hier onze eigen gemaakte meubels."
+  },
+  "projects": [
+    {
+      "id": "villa",
+      "title": "Villa BR",
+      "category": "Wonen",
+      "description": "",
+      "images": [
+        {
+          "src": "/assets/image11.webp",
+          "alt": "Villa BR — impressie 1"
+        },
+        {
+          "src": "/assets/image12.webp",
+          "alt": "Villa BR — impressie 2"
+        },
+        {
+          "src": "/assets/image13.webp",
+          "alt": "Villa BR — impressie 3"
+        },
+        {
+          "src": "/assets/image1.webp",
+          "alt": "Villa BR — impressie 4"
+        }
+      ]
+    },
+    {
+      "id": "dasko",
+      "title": "Dasko",
+      "category": "Koel & Vriestransporten",
+      "description": "",
+      "images": [
+        {
+          "src": "/assets/image14.webp",
+          "alt": "Dasko Koel & Vriestransporten"
+        }
+      ]
+    },
+    {
+      "id": "uitbouw",
+      "title": "Uitbouw LA",
+      "category": "Verbouwen",
+      "description": "",
+      "images": [
+        {
+          "src": "/assets/image4.webp",
+          "alt": "Uitbouw LA met houten constructie"
+        }
+      ]
+    },
+    {
+      "id": "villa-tuin",
+      "title": "Villa BR",
+      "category": "Gebouw en omgeving",
+      "description": "",
+      "images": [
+        {
+          "src": "/assets/image12.webp",
+          "alt": "Villa BR vanuit de tuin"
+        },
+        {
+          "src": "/assets/image1.webp",
+          "alt": "Villa BR"
+        }
+      ]
+    }
+  ],
+  "homeImages": [
+    {
+      "src": "/assets/image1.webp",
+      "alt": "Villa met markante zadeldaken"
+    },
+    {
+      "src": "/assets/image2.webp",
+      "alt": "Interieur met houten keukeneiland"
+    },
+    {
+      "src": "/assets/image3.webp",
+      "alt": "Woonkamer met zicht op de tuin"
+    },
+    {
+      "src": "/assets/image4.webp",
+      "alt": "Woning met houten uitbouw"
+    },
+    {
+      "src": "/assets/image5.webp",
+      "alt": "Moderne villa aan het water"
+    },
+    {
+      "src": "/assets/image6.webp",
+      "alt": "Houten woning met steile kap"
+    },
+    {
+      "src": "/assets/image7.webp",
+      "alt": "Vrijstaande woning in het groen"
+    }
+  ],
+  "portrait": {
+    "src": "/assets/image16.webp",
+    "alt": "Philip Boes, Boes Architecten"
+  }
+}

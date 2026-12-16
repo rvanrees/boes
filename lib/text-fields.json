@@ -1,0 +1,326 @@
+[
+  {
+    "key": "home_title",
+    "label": "Grote titel",
+    "section": "Startpagina",
+    "multiline": true
+  },
+  {
+    "key": "vision_title",
+    "label": "Titel",
+    "section": "Visie",
+    "multiline": false
+  },
+  {
+    "key": "vision_kicker",
+    "label": "Korte introductie",
+    "section": "Visie",
+    "multiline": false
+  },
+  {
+    "key": "vision_p0",
+    "label": "Inleiding",
+    "section": "Visie",
+    "multiline": true
+  },
+  {
+    "key": "vision_p1",
+    "label": "Eerste alinea",
+    "section": "Visie",
+    "multiline": true
+  },
+  {
+    "key": "vision_p2",
+    "label": "Tweede alinea",
+    "section": "Visie",
+    "multiline": true
+  },
+  {
+    "key": "value_1_title",
+    "label": "Uitgangspunt 1: titel",
+    "section": "Visie",
+    "multiline": false
+  },
+  {
+    "key": "value_1_text",
+    "label": "Uitgangspunt 1: toelichting",
+    "section": "Visie",
+    "multiline": true
+  },
+  {
+    "key": "value_2_title",
+    "label": "Uitgangspunt 2: titel",
+    "section": "Visie",
+    "multiline": false
+  },
+  {
+    "key": "value_2_text",
+    "label": "Uitgangspunt 2: toelichting",
+    "section": "Visie",
+    "multiline": true
+  },
+  {
+    "key": "value_3_title",
+    "label": "Uitgangspunt 3: titel",
+    "section": "Visie",
+    "multiline": false
+  },
+  {
+    "key": "value_3_text",
+    "label": "Uitgangspunt 3: toelichting",
+    "section": "Visie",
+    "multiline": true
+  },
+  {
+    "key": "projects_title",
+    "label": "Titel boven projecten",
+    "section": "Projecten",
+    "multiline": false
+  },
+  {
+    "key": "process_title",
+    "label": "Titel",
+    "section": "Werkwijze",
+    "multiline": true
+  },
+  {
+    "key": "process_intro",
+    "label": "Inleiding",
+    "section": "Werkwijze",
+    "multiline": true
+  },
+  {
+    "key": "step_1_title",
+    "label": "Fase 1: titel",
+    "section": "Werkwijze",
+    "multiline": false
+  },
+  {
+    "key": "step_1_text",
+    "label": "Fase 1: toelichting",
+    "section": "Werkwijze",
+    "multiline": true
+  },
+  {
+    "key": "step_2_title",
+    "label": "Fase 2: titel",
+    "section": "Werkwijze",
+    "multiline": false
+  },
+  {
+    "key": "step_2_text",
+    "label": "Fase 2: toelichting",
+    "section": "Werkwijze",
+    "multiline": true
+  },
+  {
+    "key": "step_3_title",
+    "label": "Fase 3: titel",
+    "section": "Werkwijze",
+    "multiline": false
+  },
+  {
+    "key": "step_3_text",
+    "label": "Fase 3: toelichting",
+    "section": "Werkwijze",
+    "multiline": true
+  },
+  {
+    "key": "step_4_title",
+    "label": "Fase 4: titel",
+    "section": "Werkwijze",
+    "multiline": false
+  },
+  {
+    "key": "step_4_text",
+    "label": "Fase 4: toelichting",
+    "section": "Werkwijze",
+    "multiline": true
+  },
+  {
+    "key": "step_5_title",
+    "label": "Fase 5: titel",
+    "section": "Werkwijze",
+    "multiline": false
+  },
+  {
+    "key": "step_5_text",
+    "label": "Fase 5: toelichting",
+    "section": "Werkwijze",
+    "multiline": true
+  },
+  {
+    "key": "step_6_title",
+    "label": "Fase 6: titel",
+    "section": "Werkwijze",
+    "multiline": false
+  },
+  {
+    "key": "step_6_text",
+    "label": "Fase 6: toelichting",
+    "section": "Werkwijze",
+    "multiline": true
+  },
+  {
+    "key": "step_7_title",
+    "label": "Fase 7: titel",
+    "section": "Werkwijze",
+    "multiline": false
+  },
+  {
+    "key": "step_7_text",
+    "label": "Fase 7: toelichting",
+    "section": "Werkwijze",
+    "multiline": true
+  },
+  {
+    "key": "bureau_title",
+    "label": "Titel",
+    "section": "Bureau",
+    "multiline": false
+  },
+  {
+    "key": "bureau_intro",
+    "label": "Inleiding",
+    "section": "Bureau",
+    "multiline": true
+  },
+  {
+    "key": "bureau_text",
+    "label": "Bureautekst",
+    "section": "Bureau",
+    "multiline": true
+  },
+  {
+    "key": "faq_1_title",
+    "label": "Vraag 1",
+    "section": "Bureau",
+    "multiline": false
+  },
+  {
+    "key": "faq_1_text",
+    "label": "Antwoord 1",
+    "section": "Bureau",
+    "multiline": true
+  },
+  {
+    "key": "faq_2_title",
+    "label": "Vraag 2",
+    "section": "Bureau",
+    "multiline": false
+  },
+  {
+    "key": "faq_2_text",
+    "label": "Antwoord 2",
+    "section": "Bureau",
+    "multiline": true
+  },
+  {
+    "key": "contact_title",
+    "label": "Titel",
+    "section": "Contact",
+    "multiline": true
+  },
+  {
+    "key": "contact_intro",
+    "label": "Inleiding",
+    "section": "Contact",
+    "multiline": true
+  },
+  {
+    "key": "contact_form_note",
+    "label": "Toelichting boven het contactformulier",
+    "section": "Contact",
+    "multiline": true
+  },
+  {
+    "key": "footer_text",
+    "label": "Tekst onderaan",
+    "section": "Startpagina",
+    "multiline": false
+  },
+  {
+    "key": "contact_name",
+    "label": "Naam",
+    "section": "Contact",
+    "multiline": false
+  },
+  {
+    "key": "contact_street",
+    "label": "Straat en huisnummer",
+    "section": "Contact",
+    "multiline": false
+  },
+  {
+    "key": "contact_city",
+    "label": "Postcode en plaats",
+    "section": "Contact",
+    "multiline": false
+  },
+  {
+    "key": "contact_email",
+    "label": "E-mailadres",
+    "section": "Contact",
+    "multiline": false
+  },
+  {
+    "key": "contact_form_name_label",
+    "label": "Formulier: label Naam",
+    "section": "Contact",
+    "multiline": false
+  },
+  {
+    "key": "contact_form_email_label",
+    "label": "Formulier: label E-mailadres",
+    "section": "Contact",
+    "multiline": false
+  },
+  {
+    "key": "contact_form_message_label",
+    "label": "Formulier: label bericht",
+    "section": "Contact",
+    "multiline": false
+  },
+  {
+    "key": "contact_form_name_placeholder",
+    "label": "Formulier: invultekst naam",
+    "section": "Contact",
+    "multiline": false
+  },
+  {
+    "key": "contact_form_email_placeholder",
+    "label": "Formulier: invultekst e-mailadres",
+    "section": "Contact",
+    "multiline": false
+  },
+  {
+    "key": "contact_form_message_placeholder",
+    "label": "Formulier: invultekst project",
+    "section": "Contact",
+    "multiline": false
+  },
+  {
+    "key": "contact_form_send",
+    "label": "Formulier: verzendknop (Versturen)",
+    "section": "Contact",
+    "multiline": false
+  },
+  {
+    "key": "furniture_label",
+    "label": "Label boven de titel",
+    "section": "Meubelpagina",
+    "multiline": false
+  },
+  {
+    "key": "furniture_title",
+    "label": "Titel meubelpagina",
+    "section": "Meubelpagina",
+    "multiline": true
+  },
+  {
+    "key": "furniture_empty",
+    "label": "Tekst wanneer er nog geen meubels zijn",
+    "section": "Meubelpagina",
+    "multiline": true
+  }
+]

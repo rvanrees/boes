@@ -1,0 +1,4 @@
+import { readRow, availability } from '@/lib/cms';
+import { renderSite, renderMaintenance } from '@/lib/render';
+export const dynamic='force-dynamic';
+export async function GET(){try{const row=await readRow();if(!(await availability()).siteOnline)return new Response(renderMaintenance(JSON.parse(row.published)),{status:503,headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','Retry-After':'3600','X-Content-Type-Options':'nosniff'}});return new Response(renderSite(JSON.parse(row.published)),{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}})}catch(e){console.error('Public content unavailable',e);return new Response('De website is tijdelijk niet beschikbaar. Probeer het over een moment opnieuw.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}})}}

@@ -1,0 +1,5 @@
+.boes-cursor{display:none}
+@media (hover:hover) and (pointer:fine) and (forced-colors:none){
+    .boes-cursor:not([hidden]){display:block;position:fixed;width:12px;height:12px;min-width:0;margin:0;padding:0;border:0;border-radius:50%;background:#0066ff;pointer-events:none;z-index:2147483647;transform:translate(-50%,-50%)}
+    html.boes-cursor-active,html.boes-cursor-active *{cursor:none!important}
+}

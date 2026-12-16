@@ -1,0 +1,9 @@
+import { z } from 'zod';
+export const fonts={default:'',century:"'Century Gothic', 'Avenir Next', Arial, sans-serif",arial:'Arial, Helvetica, sans-serif',verdana:'Verdana, sans-serif',georgia:'Georgia, serif',times:"'Times New Roman', serif",trebuchet:"'Trebuchet MS', sans-serif"};
+export const fontLabels={default:'Huidig lettertype',century:'Century Gothic',arial:'Arial',verdana:'Verdana',georgia:'Georgia',times:'Times New Roman',trebuchet:'Trebuchet MS'};
+const rgbChannel=z.number().int().min(0).max(255);
+export const rgbSchema=z.object({r:rgbChannel,g:rgbChannel,b:rgbChannel}).strict();
+export const typographySchema=z.object({color:rgbSchema.optional(),font:z.enum(['default','century','arial','verdana','georgia','times','trebuchet']).optional(),bold:z.boolean().optional(),italic:z.boolean().optional(),size:z.number().int().min(14).max(96).optional()}).strict();
+export type Typography=z.infer<typeof typographySchema>;
+export function typographyStyle(value?:Typography){const size=value?.size;return {color:value?.color?`rgb(${value.color.r}, ${value.color.g}, ${value.color.b})`:undefined,fontSize:size?(size>32?'clamp(2rem, 8vw, '+size/16+'rem)':size/16+'rem'):undefined,lineHeight:size?1.3:undefined,overflowWrap:size?'anywhere' as const:undefined,fontFamily:value?.font?fonts[value.font]||undefined:undefined,fontStyle:value?.italic===undefined?undefined:value.italic?'italic':'normal',fontWeight:value?.bold===undefined?undefined:value.bold?700:400};}
+export function typographyCss(value?:Typography){const s=typographyStyle(value);return [s.fontStyle?'font-style:'+s.fontStyle:'',s.fontFamily?'font-family:'+s.fontFamily:'',s.fontWeight?'font-weight:'+s.fontWeight:'',s.fontSize?'font-size:'+s.fontSize:'',s.lineHeight?'line-height:'+s.lineHeight:'',s.overflowWrap?'overflow-wrap:'+s.overflowWrap:'',s.color?'color:'+s.color:''].filter(Boolean).join(';');}

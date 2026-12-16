@@ -1,0 +1,4 @@
+import { owner,sameOrigin,jsonBody,revision,ensureRow,readRow,db,changed,state,result,failure,CmsError } from '@/lib/cms';
+import { validatePublish } from '@/lib/content';
+export const dynamic='force-dynamic';
+export async function POST(request:Request){try{await owner();sameOrigin(request);const b=await jsonBody(request),rev=revision(b.revision);await ensureRow();const r=await readRow();if(r.revision!==rev)throw new CmsError('Het concept is gewijzigd in een ander tabblad. Vernieuw eerst de pagina.',409);try{validatePublish(JSON.parse(r.draft))}catch(e){throw new CmsError((e as Error).message)}await changed(await db().prepare('UPDATE cms_content SET published=draft,published_revision=revision,published_at=? WHERE id=1 AND revision=?').bind(new Date().toISOString(),rev).run());return result(await state())}catch(e){return failure(e)}}

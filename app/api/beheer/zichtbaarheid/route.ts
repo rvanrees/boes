@@ -1,0 +1,3 @@
+import { owner,sameOrigin,jsonBody,revision,db,changed,state,result,failure,CmsError } from '@/lib/cms';
+export const dynamic='force-dynamic';
+export async function PUT(request:Request){try{await owner();sameOrigin(request);const b=await jsonBody(request),rev=revision(b.revision);if(typeof b.online!=='boolean')throw new CmsError('Kies aan of uit.');await db().prepare('INSERT OR IGNORE INTO cms_availability (id,online,revision) VALUES (1,0,0)').run();await changed(await db().prepare('UPDATE cms_availability SET online=?,revision=revision+1 WHERE id=1 AND revision=?').bind(b.online?1:0,rev).run());return result(await state())}catch(e){return failure(e)}}

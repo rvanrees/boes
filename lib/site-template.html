@@ -1,0 +1,50 @@
+<!doctype html>
+<!--
+
+
+                                                                                                 ...
+                                                                                    .++###. +#+..####++.
+                                                                                   .++++###  .##++#+++.
+                                                                                   #+++#+     +#++#+#.      .+++++
+                                                                                  .+++#.     .#+++++++.    +##+++++
+                                                                                 ++.+++.     #++++++.+#  .  .+++++++
+                                                                                 #+#+.++.    #+#++++.    ..    ++++++
+    ############         ############     ################     ##############    +#+#++++#+  #+++++#@.         #+++.#.
+    ############         ############     ################     ##############    ++#+##+++++##++++++@+.   ..+.+++++++#
+    ####        ####   ####        ####   ####               ####                +++#+#++++#+++++++#+++++#++++#++++++#.
+    ####        ####   ####        ####   ####               ####                ++++++#++##++#++++#++++++++++++++++.#.
+    ####        ####   ####        ####   ####               ####                ++++#+.  .#++++++#+++++++++++++++++#+
+    ####        ####   ####        ####   ####               ####                +++##+    #+++++++#++++++#+++++++++.
+    ############       ####        ####   ############         ############      +###+.    #++++.++#++++++++#+.
+    ############       ####        ####   ############         ############      #++.     #+######+#+++++++#+#..
+    ####        ####   ####        ####   ####                           ####           .#++++###++#####++++####
+    ####        ####   ####        ####   ####                           ####    .     +#+++++++++++++++++++++++
+    ####        ####   ####        ####   ####                           ####    #.   #@+++++++++++++++++++++++#
+    ####        ####   ####        ####   ####                           ####    .++.+@++#+++++++++++++++++++++#
+    ############         ############     ################   ##############        ++++++#++++++++++++++++++++#+
+    ############         ############     ################   ##############          #@++#++++++++++++++++++++#
+                                                                                      #++++++++++++++++++++++@.
+                                                                                       +#++++++++++++++++++++
+                                                                                         +##++++++++++++++#+
+                                                                                           +@#####++##+.++++#+
+                                                                                          .+##.  ..      .###+.  ..
+                                                                                         ###+@.   .     #####.    .
+                                                                                         #+++#    +    .#+++##    ..
+                                                                                       .#....+.+#@@@@++##++++     ..
+                                                                                      .#@#+#@@@@@@@@@@@+... .
+
+    BOES ARCHITECTEN | Design for change
+
+-->
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Boes Architecten — Design for change</title><meta name="description" content="Boes Architecten. Architectuur met ruimte voor verandering. Visie, projecten en werkwijze.">{{FAVICON_TAG}}<link rel="stylesheet" href="/style.css?v=20261201-project-hover"><script defer src="/script.js?v=20261130-menu-focus"></script><link rel="stylesheet" href="/cursor.css"><script defer src="/cursor.js"></script><style>{{BACKGROUND_STYLES}}</style></head>
+<body><div>{{PREVIEW_BANNER}}</div><a class="skip" href="#visie">Naar de inhoud</a>
+<header id="header"><a href="#home" class="brand" style="{{BRAND_POSITION}}" aria-label="{{BRAND_LABEL}}">{{HEADER_BRAND}}</a><button id="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i class="menu-icon" aria-hidden="true"></i></button><nav id="menu" hidden aria-label="Hoofdnavigatie"><a href="#visie">Visie</a><a href="#projecten">Projecten</a><a href="#werkwijze">Werkwijze</a><a href="{{FURNITURE_URL}}">Meubels</a><a href="#bureau">Bureau</a><a href="#contact">Contact</a></nav></header>
+<main><section class="hero" id="home" aria-label="Boes Architecten"><img id="hero-image" src="{{HERO_SRC}}" alt="{{HERO_ALT}}" fetchpriority="high"><div class="shade"></div><div class="hero-copy"><h1>{{home_title}}</h1></div><a href="#visie" class="discover">Visie <span aria-hidden="true">↓</span></a><div class="slide-controls"><button id="previous" aria-label="Vorige afbeelding">←</button><button id="next" aria-label="Volgende afbeelding">→</button></div></section>
+<section class="vision section" id="visie"><div class="section-top"><span>{{vision_kicker}}</span></div><h2>{{vision_title}}</h2><div class="vision-grid"><p class="intro">{{vision_p0}}</p><div><p>{{vision_p1}}</p><p>{{vision_p2}}</p></div></div><div class="values"><article><details class="value-details"><summary><h3>{{value_1_title}}</h3></summary><p>{{value_1_text}}</p></details></article><article><details class="value-details"><summary><h3>{{value_2_title}}</h3></summary><p>{{value_2_text}}</p></details></article><article><details class="value-details"><summary><h3>{{value_3_title}}</h3></summary><p>{{value_3_text}}</p></details></article></div></section>
+<section class="projects" id="projecten"><div class="section project-heading"><h2>{{projects_title}}</h2></div><div class="project-grid">{{PROJECT_GRID}}</div></section>
+<section class="section process" id="werkwijze"><div><h2>{{process_title}}</h2><p>{{process_intro}}</p></div><div class="steps">{{PROCESS_STEPS}}</div></section>
+<section class="bureau" id="bureau"><div class="portrait"><img loading="lazy" src="{{PORTRAIT_SRC}}" alt="{{PORTRAIT_ALT}}"></div><div class="bureau-copy"><h2>{{bureau_title}}</h2><p class="intro">{{bureau_intro}}</p><p>{{bureau_text}}</p><details><summary>{{faq_1_title}}</summary><p>{{faq_1_text}}</p></details><details><summary>{{faq_2_title}}</summary><p>{{faq_2_text}}</p></details></div></section>
+<section class="section contact" id="contact"><div><h2>{{contact_title}}</h2><p>{{contact_intro}}</p><address class="contact-note" style="font-style:normal">{{CONTACT_ADDRESS}}</address></div><form id="contact-form" data-recipient="{{contact_email}}" aria-describedby="contact-form-note"><template id="contact-form-note-active">{{contact_form_note}}</template><label for="name">{{contact_form_name_label}}</label><input id="name" class="{{FORM_NAME_CLASS}}" style="{{FORM_NAME_STYLE}}" name="name" required maxlength="150" autocomplete="name" placeholder="{{contact_form_name_placeholder}}"><label for="email">{{contact_form_email_label}}</label><input id="email" class="{{FORM_EMAIL_CLASS}}" style="{{FORM_EMAIL_STYLE}}" name="email" required maxlength="254" type="email" autocomplete="email" placeholder="{{contact_form_email_placeholder}}"><label for="message">{{contact_form_message_label}}</label><textarea id="message" class="{{FORM_MESSAGE_CLASS}}" style="{{FORM_MESSAGE_STYLE}}" name="message" required maxlength="5000" rows="4" placeholder="{{contact_form_message_placeholder}}"></textarea><div class="contact-trap" aria-hidden="true"><label for="contact-website">Website</label><input id="contact-website" name="website" tabindex="-1" autocomplete="off"></div><p class="form-note" id="contact-form-note">Je kunt ons rechtstreeks mailen via <a href="mailto:{{contact_email}}" style="text-decoration:underline">{{CONTACT_EMAIL_LABEL}}</a>. Het formulier is tijdelijk niet beschikbaar.</p><button class="send" type="submit" style="{{FORM_SEND_STYLE}}" data-label="{{FORM_SEND_LABEL}}" disabled><span class="send-label">{{FORM_SEND_LABEL}}</span><svg class="send-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"/></svg></button></form></section></main>
+<footer><a href="#home" class="brand" style="{{FOOTER_BRAND_POSITION}}" aria-label="{{FOOTER_BRAND_LABEL}}">{{FOOTER_BRAND}}</a><span>{{footer_text}}</span><a href="#home">Terug naar boven ↑</a></footer>
+<dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-heading"><div><h2 id="dialog-title"></h2><p id="dialog-category" hidden></p></div><button id="close-dialog" aria-label="Sluit project">Sluiten ×</button></div><p id="project-description" style="white-space:pre-line"></p><div id="project-images"></div><p id="project-disclaimer" hidden></p></dialog>
+<script id="site-data" type="application/json">{{SITE_DATA}}</script></body></html>

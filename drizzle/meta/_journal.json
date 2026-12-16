@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1789929225042,
+      "tag": "0000_fat_franklin_richards",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1789977600153,
+      "tag": "0001_nostalgic_cardiac",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1790192015408,
+      "tag": "0002_many_captain_marvel",
+      "breakpoints": true
+    }
+  ]
+}

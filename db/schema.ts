@@ -1,0 +1,7 @@
+import { sqliteTable, integer, text } from 'drizzle-orm/sqlite-core';
+export const content = sqliteTable('cms_content', { id: integer('id').primaryKey(), draft: text('draft').notNull(), published: text('published').notNull(), revision: integer('revision').notNull().default(0), publishedRevision: integer('published_revision').notNull().default(0), updatedAt: text('updated_at').notNull(), publishedAt: text('published_at') });
+export const owners = sqliteTable('cms_owners', { id: integer('id').primaryKey(), userId: text('user_id').notNull().unique(), createdAt: text('created_at').notNull() });
+export const media = sqliteTable('cms_media', { id: text('id').primaryKey(), ownerId: text('owner_id').notNull(), filename: text('filename').notNull(), mime: text('mime').notNull(), size: integer('size').notNull(), createdAt: text('created_at').notNull() });
+export const availability = sqliteTable('cms_availability', { id: integer('id').primaryKey(), online: integer('online').notNull().default(0), revision: integer('revision').notNull().default(0) });
+export const mailSettings = sqliteTable('mail_settings', { id: integer('id').primaryKey(), password: text('password').notNull(), verified: integer('verified').notNull().default(0) });
+export const mailLimits = sqliteTable('mail_limits', { key: text('key').primaryKey(), count: integer('count').notNull(), expires: integer('expires').notNull() });
